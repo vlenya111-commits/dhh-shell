@@ -1,0 +1,10 @@
+{
+  "gaps_in": 5,
+  "gaps_out": 10,
+  "border_size": 2,
+  "rounding": 10,
+  "blur_enabled": true,
+  "panel_opacity": 0.85,
+  "accent_color": "#7aa2f7",
+  "panel_height": 34
+}
