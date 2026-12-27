@@ -37,7 +37,7 @@
 1. Склонируйте репозиторий в каталог конфигов Quickshell:
 
 ```bash
-git clone <URL_РЕПОЗИТОРИЯ> ~/.config/quickshell/dhhshell
+git clone https://github.com/vlenya111-commits/dhh-shell.git ~/.config/quickshell/dhhshell
 ```
 
 2. Подключите генерируемый файл темы в ваш `~/.config/hypr/hyprland.conf`:
