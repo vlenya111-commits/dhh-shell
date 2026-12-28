@@ -40,8 +40,9 @@ FloatingWindow {
                 Layout.fillWidth: true
                 from: Theme.limits.gaps_in.min; to: Theme.limits.gaps_in.max
                 stepSize: Theme.limits.gaps_in.step; snapMode: Slider.SnapAlways
-                value: settings.gapsIn
-                onMoved: { settings.gapsIn = Math.round(value); win.settingEdited(); }
+                Component.onCompleted: value = settings.gapsIn
+                onValueChanged: settings.gapsIn = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
             }
 
             Text { text: "Внешние отступы (gaps_out): " + settings.gapsOut; color: "#d0d0d0" }
@@ -49,8 +50,9 @@ FloatingWindow {
                 Layout.fillWidth: true
                 from: Theme.limits.gaps_out.min; to: Theme.limits.gaps_out.max
                 stepSize: Theme.limits.gaps_out.step; snapMode: Slider.SnapAlways
-                value: settings.gapsOut
-                onMoved: { settings.gapsOut = Math.round(value); win.settingEdited(); }
+                Component.onCompleted: value = settings.gapsOut
+                onValueChanged: settings.gapsOut = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
             }
 
             Text { text: "Толщина рамок (border_size): " + settings.borderSize; color: "#d0d0d0" }
@@ -58,8 +60,9 @@ FloatingWindow {
                 Layout.fillWidth: true
                 from: Theme.limits.border_size.min; to: Theme.limits.border_size.max
                 stepSize: Theme.limits.border_size.step; snapMode: Slider.SnapAlways
-                value: settings.borderSize
-                onMoved: { settings.borderSize = Math.round(value); win.settingEdited(); }
+                Component.onCompleted: value = settings.borderSize
+                onValueChanged: settings.borderSize = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
             }
 
             Text { text: "Скругление углов: " + settings.rounding; color: "#d0d0d0" }
@@ -67,8 +70,9 @@ FloatingWindow {
                 Layout.fillWidth: true
                 from: Theme.limits.rounding.min; to: Theme.limits.rounding.max
                 stepSize: Theme.limits.rounding.step; snapMode: Slider.SnapAlways
-                value: settings.rounding
-                onMoved: { settings.rounding = Math.round(value); win.settingEdited(); }
+                Component.onCompleted: value = settings.rounding
+                onValueChanged: settings.rounding = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
             }
 
             RowLayout {
@@ -85,8 +89,9 @@ FloatingWindow {
                 Layout.fillWidth: true
                 from: Theme.limits.panel_opacity.min; to: Theme.limits.panel_opacity.max
                 stepSize: Theme.limits.panel_opacity.step; snapMode: Slider.SnapAlways
-                value: settings.panelOpacity
-                onMoved: { settings.panelOpacity = Math.round(value * 100) / 100; win.settingEdited(); }
+                Component.onCompleted: value = settings.panelOpacity
+                onValueChanged: settings.panelOpacity = Math.round(value * 100) / 100
+                onPressedChanged: if (!pressed) win.settingEdited()
             }
 
             Text { text: "Акцентный цвет (hex)"; color: "#d0d0d0" }
