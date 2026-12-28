@@ -103,6 +103,97 @@ FloatingWindow {
                 }
             }
 
+            Text { text: "Панель"; color: "#e8e8e8"; font.pixelSize: 20; font.bold: true }
+
+            Text { text: "Стиль панели"; color: "#d0d0d0" }
+            RowLayout {
+                Layout.fillWidth: true
+                spacing: 4
+
+                Rectangle {
+                    Layout.fillWidth: true
+                    height: 30
+                    radius: 6
+                    color: settings.barStyle === "islands" ? settings.accentColor : "#3a3f4a"
+                    Text {
+                        anchors.centerIn: parent
+                        text: "Островки"
+                        color: settings.barStyle === "islands" ? "#111111" : "#e6e6e6"
+                        font.pixelSize: 11
+                    }
+                    MouseArea {
+                        anchors.fill: parent
+                        onClicked: settings.barStyle = "islands"
+                    }
+                }
+
+                Rectangle {
+                    Layout.fillWidth: true
+                    height: 30
+                    radius: 6
+                    color: settings.barStyle === "floating" ? settings.accentColor : "#3a3f4a"
+                    Text {
+                        anchors.centerIn: parent
+                        text: "Парящая"
+                        color: settings.barStyle === "floating" ? "#111111" : "#e6e6e6"
+                        font.pixelSize: 11
+                    }
+                    MouseArea {
+                        anchors.fill: parent
+                        onClicked: settings.barStyle = "floating"
+                    }
+                }
+
+                Rectangle {
+                    Layout.fillWidth: true
+                    height: 30
+                    radius: 6
+                    color: settings.barStyle === "solid" ? settings.accentColor : "#3a3f4a"
+                    Text {
+                        anchors.centerIn: parent
+                        text: "Вплотную"
+                        color: settings.barStyle === "solid" ? "#111111" : "#e6e6e6"
+                        font.pixelSize: 11
+                    }
+                    MouseArea {
+                        anchors.fill: parent
+                        onClicked: settings.barStyle = "solid"
+                    }
+                }
+            }
+
+            Text { text: "Отступ от краев: " + settings.barMargin; color: "#d0d0d0" }
+            Slider {
+                Layout.fillWidth: true
+                from: Theme.limits.bar_margin.min; to: Theme.limits.bar_margin.max
+                stepSize: Theme.limits.bar_margin.step; snapMode: Slider.SnapAlways
+                Component.onCompleted: value = settings.barMargin
+                onValueChanged: settings.barMargin = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
+            }
+
+            Text { text: "Скругление панели: " + settings.barRadius; color: "#d0d0d0" }
+            Slider {
+                Layout.fillWidth: true
+                from: Theme.limits.bar_radius.min; to: Theme.limits.bar_radius.max
+                stepSize: Theme.limits.bar_radius.step; snapMode: Slider.SnapAlways
+                Component.onCompleted: value = settings.barRadius
+                onValueChanged: settings.barRadius = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
+            }
+
+            Text { text: "Зазор островков: " + settings.islandSpacing; color: "#d0d0d0" }
+            Slider {
+                Layout.fillWidth: true
+                from: Theme.limits.island_spacing.min; to: Theme.limits.island_spacing.max
+                stepSize: Theme.limits.island_spacing.step; snapMode: Slider.SnapAlways
+                Component.onCompleted: value = settings.islandSpacing
+                onValueChanged: settings.islandSpacing = Math.round(value)
+                onPressedChanged: if (!pressed) win.settingEdited()
+                enabled: settings.barStyle === "islands"
+                opacity: settings.barStyle === "islands" ? 1 : 0.5
+            }
+
             Text { text: "Акцентный цвет (hex)"; color: "#d0d0d0" }
             RowLayout {
                 Layout.fillWidth: true

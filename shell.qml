@@ -38,6 +38,7 @@ ShellRoot {
             screen: modelData
             anchors { top: true; left: true; right: true }
             implicitHeight: settingsSvc.panelHeight
+                exclusiveZone: settingsSvc.barStyle === "solid" ? settingsSvc.panelHeight : settingsSvc.panelHeight + settingsSvc.barMargin
             color: "transparent"
 
             Bar {

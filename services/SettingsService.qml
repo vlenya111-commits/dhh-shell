@@ -17,6 +17,10 @@ QtObject {
     property string accentColor: Theme.defaults.accent_color
     property int panelHeight: Theme.defaults.panel_height
     property bool showWorkspaceNumbers: Theme.defaults.show_workspace_numbers
+    property string barStyle: Theme.defaults.bar_style
+    property int barMargin: Theme.defaults.bar_margin
+    property int barRadius: Theme.defaults.bar_radius
+    property int islandSpacing: Theme.defaults.island_spacing
 
     signal changed()
 
@@ -30,7 +34,11 @@ QtObject {
             panel_opacity: panelOpacity,
             accent_color: accentColor,
             panel_height: panelHeight,
-            show_workspace_numbers: showWorkspaceNumbers
+            show_workspace_numbers: showWorkspaceNumbers,
+            bar_style: barStyle,
+            bar_margin: barMargin,
+            bar_radius: barRadius,
+            island_spacing: islandSpacing
         };
     }
 
@@ -46,6 +54,10 @@ QtObject {
             accentColor = obj.accent_color ?? Theme.defaults.accent_color;
             panelHeight = obj.panel_height ?? Theme.defaults.panel_height;
             showWorkspaceNumbers = obj.show_workspace_numbers ?? Theme.defaults.show_workspace_numbers;
+            barStyle = obj.bar_style ?? Theme.defaults.bar_style;
+            barMargin = obj.bar_margin ?? Theme.defaults.bar_margin;
+            barRadius = obj.bar_radius ?? Theme.defaults.bar_radius;
+            islandSpacing = obj.island_spacing ?? Theme.defaults.island_spacing;
         } catch (e) {
             console.log("SettingsService: не удалось прочитать settings.json, используются дефолты:", e);
         }
@@ -63,6 +75,10 @@ QtObject {
         accentColor = Theme.defaults.accent_color;
         panelHeight = Theme.defaults.panel_height;
         showWorkspaceNumbers = Theme.defaults.show_workspace_numbers;
+        barStyle = Theme.defaults.bar_style;
+        barMargin = Theme.defaults.bar_margin;
+        barRadius = Theme.defaults.bar_radius;
+        islandSpacing = Theme.defaults.island_spacing;
         changed();
         save();
     }
