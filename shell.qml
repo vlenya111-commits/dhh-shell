@@ -62,22 +62,12 @@ ShellRoot {
 
     Variants {
         model: Quickshell.screens
-        delegate: PanelWindow {
+        delegate: DesktopWidget {
             required property var modelData
             screen: modelData
-            anchors { top: true; left: true }
-            margins.top: 80
-            margins.left: 20
-            width: 220
-            height: 200
-            color: "transparent"
-            exclusiveZone: 0
-
-            DesktopWidget {
-                anchors.fill: parent
-                settings: settingsSvc
-                widgetType: "clock"
-            }
+            settings: settingsSvc
+            systemStatus: null
+            widgetId: "clock-1"
         }
     }
 }
