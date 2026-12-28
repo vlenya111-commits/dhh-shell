@@ -20,7 +20,9 @@ Rectangle {
 
     ColumnLayout {
         id: contentCol
-        anchors.fill: parent
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: parent.top
         anchors.margins: 16
         spacing: 8
 

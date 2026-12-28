@@ -59,4 +59,22 @@ ShellRoot {
             onResetRequested: settingsSvc.resetToDefaults()
         }
     }
+
+    Variants {
+        model: Quickshell.screens
+        delegate: PanelWindow {
+            required property var modelData
+            screen: modelData
+            anchors { top: true; left: true }
+            margins { top: 80; left: 20 }
+            width: 220
+            color: "transparent"
+
+            DesktopWidget {
+                anchors.fill: parent
+                settings: settingsSvc
+                widgetType: "clock"
+            }
+        }
+    }
 }
