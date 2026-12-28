@@ -66,9 +66,12 @@ ShellRoot {
             required property var modelData
             screen: modelData
             anchors { top: true; left: true }
-            margins { top: 80; left: 20 }
+            margins.top: 80
+            margins.left: 20
             width: 220
+            height: 200
             color: "transparent"
+            exclusiveZone: 0
 
             DesktopWidget {
                 anchors.fill: parent

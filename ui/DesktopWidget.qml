@@ -20,10 +20,9 @@ Rectangle {
 
     ColumnLayout {
         id: contentCol
-        anchors.left: parent.left
-        anchors.right: parent.right
-        anchors.top: parent.top
-        anchors.margins: 16
+        width: parent.width - 32
+        x: 16
+        y: 16
         spacing: 8
 
         // --- Clock widget ---
