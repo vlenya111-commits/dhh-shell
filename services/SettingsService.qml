@@ -16,6 +16,7 @@ QtObject {
     property real panelOpacity: Theme.defaults.panel_opacity
     property string accentColor: Theme.defaults.accent_color
     property int panelHeight: Theme.defaults.panel_height
+    property bool showWorkspaceNumbers: Theme.defaults.show_workspace_numbers
 
     signal changed()
 
@@ -28,7 +29,8 @@ QtObject {
             blur_enabled: blurEnabled,
             panel_opacity: panelOpacity,
             accent_color: accentColor,
-            panel_height: panelHeight
+            panel_height: panelHeight,
+            show_workspace_numbers: showWorkspaceNumbers
         };
     }
 
@@ -43,6 +45,7 @@ QtObject {
             panelOpacity = obj.panel_opacity ?? Theme.defaults.panel_opacity;
             accentColor = obj.accent_color ?? Theme.defaults.accent_color;
             panelHeight = obj.panel_height ?? Theme.defaults.panel_height;
+            showWorkspaceNumbers = obj.show_workspace_numbers ?? Theme.defaults.show_workspace_numbers;
         } catch (e) {
             console.log("SettingsService: не удалось прочитать settings.json, используются дефолты:", e);
         }
@@ -59,6 +62,7 @@ QtObject {
         panelOpacity = Theme.defaults.panel_opacity;
         accentColor = Theme.defaults.accent_color;
         panelHeight = Theme.defaults.panel_height;
+        showWorkspaceNumbers = Theme.defaults.show_workspace_numbers;
         changed();
         save();
     }

@@ -94,6 +94,15 @@ FloatingWindow {
                 onPressedChanged: if (!pressed) win.settingEdited()
             }
 
+            RowLayout {
+                Layout.fillWidth: true
+                Text { text: "Показывать номера рабочих столов"; color: "#d0d0d0"; Layout.fillWidth: true }
+                Switch {
+                    checked: settings.showWorkspaceNumbers
+                    onToggled: { settings.showWorkspaceNumbers = checked; win.settingEdited(); }
+                }
+            }
+
             Text { text: "Акцентный цвет (hex)"; color: "#d0d0d0" }
             RowLayout {
                 Layout.fillWidth: true

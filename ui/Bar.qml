@@ -25,12 +25,19 @@ Rectangle {
                 delegate: Rectangle {
                     required property var modelData
                     readonly property bool active: modelData.id === bar.hypr.activeWorkspaceId
-                    width: 28
-                    height: 24
-                    radius: 7
-                    color: active ? bar.settings.accentColor : "#2b2f3a"
+                    readonly property bool busy: modelData.windows > 0
+                    readonly property bool showNumbers: settings.showWorkspaceNumbers
+
+                    width: showNumbers ? 28 : (active ? 24 : (busy ? 8 : 6))
+                    height: showNumbers ? 24 : 8
+                    radius: showNumbers ? 7 : 4
+                    color: active ? settings.accentColor : (showNumbers ? "#2b2f3a" : (busy ? "#55555588" : "#33333388"))
+
+                    Behavior on width { NumberAnimation { duration: 150; easing.type: Easing.OutCubic } }
+                    Behavior on color { ColorAnimation { duration: 150; easing.type: Easing.OutCubic } }
 
                     Text {
+                        visible: showNumbers
                         anchors.centerIn: parent
                         text: modelData.id
                         color: active ? "#111111" : "#d8d8d8"

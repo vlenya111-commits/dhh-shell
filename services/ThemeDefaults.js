@@ -8,7 +8,8 @@ var defaults = {
     blur_enabled: true,
     panel_opacity: 0.85,
     accent_color: "#7aa2f7",
-    panel_height: 34
+    panel_height: 34,
+    show_workspace_numbers: true
 };
 
 var limits = {
