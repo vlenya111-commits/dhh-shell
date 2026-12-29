@@ -3,6 +3,7 @@
 Минималистичная оболочка поверх Hyprland на Quickshell (QML). Сделал для себя, потому что нравится тайлинг Hyprland, но надоело каждый раз лезть в текстовые конфиги ради отступов, шрифтов и цветов - здесь всё крутится в обычном окне настроек и пишется в один JSON.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a13cf088-5dfb-443b-ac38-042abc83940a" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/48fd44fe-5758-44af-83cc-246c6739d5cc" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fb07584-1980-45f4-8c36-4ee8ffb7ea41" />
 
 ## Что умеет
 
