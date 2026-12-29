@@ -28,18 +28,21 @@
 ## Установка и запуск
 
 1. Склонируйте репозиторий в папку конфигов Quickshell:
+```
 bash
 git clone https://github.com/vlenya111-commits/dhh-shell.git ~/.config/quickshell/dhh-shell
-Используйте код с осторожностью.
-2. Подключите генерируемый файл темы в ~/.config/hypr/hyprland.conf:
+```
+3. Подключите генерируемый файл темы в ~/.config/hypr/hyprland.conf:
+```
 ini
 source = ~/.config/quickshell/dhh-shell/theme.conf
-Используйте код с осторожностью.
-3. При желании повесьте встроенный лаунчер на хоткей вместо wofi через quickshell ipc call.
-4. Запустите оболочку внутри живой сессии Hyprland:
+```
+4. При желании повесьте встроенный лаунчер на хоткей вместо wofi через quickshell ipc call.
+5. Запустите оболочку внутри живой сессии Hyprland:
+```
 bash
 quickshell -p ~/.config/quickshell/dhh-shell
-Используйте код с осторожностью.
+```
 Вложенный запуск внутри GNOME (Mutter) не заведётся - нужен композитор с поддержкой wlr-layer-shell.
 
 ## В планах
