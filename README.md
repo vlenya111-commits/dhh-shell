@@ -4,6 +4,7 @@
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a13cf088-5dfb-443b-ac38-042abc83940a" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/48fd44fe-5758-44af-83cc-246c6739d5cc" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fb07584-1980-45f4-8c36-4ee8ffb7ea41" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/096450cf-2d95-4c6e-9d7b-16b94fdf8a6f" />
 
 ## Что умеет
 
