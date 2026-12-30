@@ -4,8 +4,7 @@ import QtQuick
 import "ui"
 import "services"
 
-// ПРОВЕРИТЬ при первом запуске: API Quickshell (ShellRoot/FloatingWindow/StdioCollector)
-// и имена опций Hyprland для 0.55.2 (см. services/HyprlandService.qml).
+
 ShellRoot {
     id: root
 
