@@ -1,7 +1,7 @@
 ## dhh-shell
 
 Минималистичная оболочка поверх Hyprland на Quickshell (QML). Сделал для себя, потому что нравится тайлинг Hyprland, но надоело каждый раз лезть в текстовые конфиги ради отступов, шрифтов и цветов - здесь всё крутится в обычном окне настроек и пишется в один JSON.
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/48fd44fe-5758-44af-83cc-246c6739d5cc" />
+<img width="879" height="612" alt="image" src="https://github.com/user-attachments/assets/34bad66e-83e7-429e-a25e-4ad019e2db57" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2fb07584-1980-45f4-8c36-4ee8ffb7ea41" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/096450cf-2d95-4c6e-9d7b-16b94fdf8a6f" />
 
